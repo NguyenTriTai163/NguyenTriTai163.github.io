@@ -1,0 +1,123 @@
+/*
+
+    The following CSS codes are created by the YellowPencil plugin.
+    https://yellowpencil.waspthemes.com/
+
+
+    T A B L E   O F   C O N T E N T S
+    ........................................................................
+
+    01. Global Styles
+    02. Category Page
+    03. "Compare Products" Page
+    04. "Trang Chủ" Page
+    05. "Tài khoản" Page
+    06. "Liên hệ" Page
+    07. "Giới thiệu" Page
+
+*/
+
+
+
+/*-----------------------------------------------*/
+/*  Global Styles                                */
+/*-----------------------------------------------*/
+body #content .col-sm-4{
+	-webkit-transform:translatex(0px) translatey(0px);	-ms-transform:translatex(0px) translatey(0px);	transform:translatex(0px) translatey(0px);
+}
+
+body #search h4{
+	display:none;
+}
+
+body #search{
+	display:none;
+}
+
+body .main-wrapper .sidebar-area h4{
+	display:none;
+}
+
+
+
+/*-----------------------------------------------*/
+/*  Category Page                                */
+/*-----------------------------------------------*/
+body.category #search h4{
+	display:none;
+}
+
+body.category #search{
+	display:none;
+}
+
+body.category #content .sidebar-area h4{
+	display:none;
+}
+
+
+
+/*-----------------------------------------------*/
+/*  "Compare Products" Page                      */
+/*-----------------------------------------------*/
+body.page-id-352 #search h4{
+	-webkit-transform:translatex(0px) translatey(0px);	-ms-transform:translatex(0px) translatey(0px);	transform:translatex(0px) translatey(0px);
+}
+
+
+
+/*-----------------------------------------------*/
+/*  "Trang Chủ" Page                           */
+/*-----------------------------------------------*/
+body.page-id-67 #sidebar .sidebar-area h4{
+	display:none;
+}
+
+body.page-id-67 #search{
+	display:none;
+}
+
+body.page-id-67 #sidebar ul li{
+	opacity:1;
+	-webkit-transform:translatex(0px) translatey(0px);	-ms-transform:translatex(0px) translatey(0px);	transform:translatex(0px) translatey(0px);
+	background-position-x:0%;
+}
+
+body.page-id-67 .feature-post-thumbnail .bread_crumb span{
+	display:none;
+}
+
+
+
+/*-----------------------------------------------*/
+/*  "Tài khoản" Page                          */
+/*-----------------------------------------------*/
+body.page-id-10 #sidebar .sidebar-area h4{
+	display:none;
+}
+
+body.page-id-10 .feature-post-thumbnail .bread_crumb span{
+	display:none;
+}
+
+
+
+/*-----------------------------------------------*/
+/*  "Liên hệ" Page                            */
+/*-----------------------------------------------*/
+body.page-id-246 #sidebar .sidebar-area h4{
+	display:none;
+}
+
+body.page-id-246 .feature-post-thumbnail .bread_crumb span{
+	display:none;
+}
+
+
+
+/*-----------------------------------------------*/
+/*  "Giới thiệu" Page                        */
+/*-----------------------------------------------*/
+body.page-id-244 .feature-post-thumbnail .bread_crumb span{
+	display:none;
+}
